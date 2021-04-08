@@ -1,5 +1,3 @@
-# API Documentations
-
 ### I. Questionaire
 
 `GET` **/class?class_code=all**
